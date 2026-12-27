@@ -12,6 +12,7 @@ dist
 # Misc
 .DS_Store
 *.pem
+*.mp4
 
 # Logs
 npm-debug.log*

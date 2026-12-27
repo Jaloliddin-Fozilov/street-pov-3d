@@ -1,3 +1,8 @@
+/**
+ * StreetChunk.tsx - Spatial 80m x 80m city chunk renderer.
+ * AI Assistance Citation: Generative AI assisted in structuring chunked landmark
+ * placement and procedural vehicle distribution.
+ */
 import React, { useMemo } from 'react';
 import { RoadNetworkMesh } from './RoadNetworkMesh';
 import { BuildingMesh } from './BuildingMesh';

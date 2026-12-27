@@ -1,3 +1,9 @@
+/**
+ * Street POV 3D - CS50x Final Project
+ * Author: Jaloliddin Fazilov (GitHub: Jaloliddin-Fozilov, edX: jaloliddinish)
+ * AI Assistance Citation: Generative AI (Google Gemini / Antigravity) was used
+ * as a coding assistant for React Three Fiber structure and TypeScript boilerplate.
+ */
 import React, { Suspense, useState, useEffect } from 'react';
 import { SceneCanvas } from './components/3d/SceneCanvas';
 import { HUD } from './components/ui/HUD';
