@@ -4,6 +4,7 @@ import { searchCity } from '../../data/streetsData';
 import { StreetData, POIData } from '../../types';
 import { useWorldStore } from '../../stores/useWorldStore';
 import { soundManager } from '../../audio/SoundManager';
+import { getSafePOIViewPosition } from '../../utils/math';
 
 export const SearchBar: React.FC = () => {
   const [query, setQuery] = useState('');
@@ -34,7 +35,7 @@ export const SearchBar: React.FC = () => {
   const handleSelectPOI = (poi: POIData) => {
     soundManager.playPOIDiscovery();
     setSelectedPOI(poi);
-    teleportTo(poi.position);
+    teleportTo(getSafePOIViewPosition(poi.position));
     setQuery('');
     setIsOpen(false);
   };

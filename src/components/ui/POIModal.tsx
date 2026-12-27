@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useWorldStore } from '../../stores/useWorldStore';
 import { soundManager } from '../../audio/SoundManager';
+import { getSafePOIViewPosition } from '../../utils/math';
 import { X, Volume2, VolumeX, Navigation, Star, Clock, MapPin, Sparkles } from 'lucide-react';
 
 export const POIModal: React.FC = () => {
@@ -31,7 +32,7 @@ export const POIModal: React.FC = () => {
 
   const handleTeleport = () => {
     soundManager.playClick();
-    teleportTo(selectedPOI.position);
+    teleportTo(getSafePOIViewPosition(selectedPOI.position));
     handleClose();
   };
 

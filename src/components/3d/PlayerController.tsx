@@ -128,6 +128,9 @@ export const PlayerController: React.FC = () => {
 
       if (t >= 1) {
         isFlying.current = false;
+        // Face toward the landmark (+X) when landing on the avenue
+        yawRef.current = -Math.PI / 2;
+        pitchRef.current = 0.04;
         clearTeleport();
       }
       return;

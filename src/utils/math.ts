@@ -32,3 +32,16 @@ export function lerp(a: number, b: number, t: number): number {
 export function clamp(val: number, min: number, max: number): number {
   return Math.max(min, Math.min(max, val));
 }
+
+/**
+ * Returns a safe street-level viewing coordinate in front of a POI building
+ * so teleporting lands on the open avenue rather than inside building colliders.
+ */
+export function getSafePOIViewPosition(pos: [number, number, number]): [number, number, number] {
+  const chunk = worldToChunk(pos[0], pos[2]);
+  const chunkCenterX = chunk.x * CHUNK_SIZE;
+  const localX = pos[0] - chunkCenterX;
+  // Place player on the avenue/sidewalk (local X ~ 4m) facing the building
+  const safeX = localX > 10 ? chunkCenterX + 4 : pos[0] - 12;
+  return [safeX, 1.2, pos[2]];
+}
