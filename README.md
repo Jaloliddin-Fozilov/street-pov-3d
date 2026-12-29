@@ -1,7 +1,6 @@
 # Street POV 3D — Interactive 100+ Street Open-World Web Platform
 
-#### Video Demo: <URL HERE>
-*(Note: Upload the generated `cs50_final_project_demo.mp4` to YouTube as Public or Unlisted and replace `<URL HERE>` with your YouTube link before submitting.)*
+#### Video Demo: https://youtu.be/Ylu9o7kEZ5s
 
 - **Author:** Jaloliddin Fazilov
 - **GitHub:** [Jaloliddin-Fozilov](https://github.com/Jaloliddin-Fozilov)
